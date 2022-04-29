@@ -31,7 +31,7 @@
 <tr>
 <td>hashedPassword</td>
 <td>varchar</td>
-<td>not null, unique</td>
+<td>not null</td>
 </tr>
 <tr>
 <td>created_at</td>
