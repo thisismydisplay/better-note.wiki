@@ -35,7 +35,7 @@ BetterNote is a note-taking app where users can take notes and organize notes us
 ## Bonus Features
 
 ### Notebooks
-*EDIT functionality
+* EDIT functionality
 
 ### Tags
 * Users can CREATE tags for their notes
