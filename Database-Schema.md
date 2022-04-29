@@ -20,17 +20,17 @@
 </tr>
 <tr>
 <td>userName</td>
-<td>string</td>
+<td>varchar</td>
 <td>not null, unique</td>
 </tr>
 <tr>
 <td>email</td>
-<td>string</td>
+<td>varchar</td>
 <td>not null, unique</td>
 </tr>
 <tr>
 <td>hashedPassword</td>
-<td>string.binary</td>
+<td>varchar</td>
 <td>not null, unique</td>
 </tr>
 <tr>
