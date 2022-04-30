@@ -1,7 +1,6 @@
 # Entity Relationship Diagram
 
-![solo-evernote-clone](https://user-images.githubusercontent.com/66559149/166075676-002611c3-cb44-4067-8c16-250d78796df9.png)
-
+![betternote-db-schema-1](https://user-images.githubusercontent.com/66559149/166115000-fd94f43d-0b32-46c1-acfa-f867e21dc314.png)
 
 ## users
 <table role="table">
